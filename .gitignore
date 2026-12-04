@@ -1,0 +1,12 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.mex*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw datasets (uncomment if Part C uses large files)
+# data/*.mat
