@@ -2,6 +2,7 @@
 *.asv
 *.m~
 *.mex*
+figures/*.png
 
 # OS files
 .DS_Store
